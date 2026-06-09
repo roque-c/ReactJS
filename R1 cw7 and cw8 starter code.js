@@ -1,4 +1,4 @@
-//REACT CW7 Starter Code:
+//-----------------------------REACT CW7 Starter Code:--------------------------------------------
 
 function ProfileCard() {
   return (
@@ -19,7 +19,9 @@ export default function App() {
   );
 }
 
-//React Cw8 Starter Code:
+//-----------------------------React Cw8 Starter Code:-----------------------------------------------------
+
+
 function StudentCard(props) {
   return (
     <div style={{ border: "1px solid gray", margin: "8px", padding: "8px" }}>
